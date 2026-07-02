@@ -830,12 +830,33 @@ conda env update -f environments/environment_base.yml
 
 Raw sequencing reads for the 2022 Mongolian LSDV outbreak samples will be deposited in the NCBI Sequence Read Archive (SRA). 
 
+**Post-Submission Data Commit**
+
+**Probe Design**
+
+The myBaits probe panel used for target enrichment (CL-CAP workflow, Methods section 2.2) is now available in the `/myBaits` folder:
+
+- **Probe sequences**: `myBaits/filtered-candidate_probes.clean.fas` (FASTA format) — the custom LSDV probe panel referenced in the submitted thesis
+- **Target sequences**: `myBaits/input-seq.clean.fas` (FASTA format) — reference sequences used for probe design
+
+Retrospective repository commit ensures public accessibility of this data.
+
+**Probe Validation**
+
+The output from validation of the probe panel using the ProbeTools capture, getlowcov, and stats modules is available in the `/ProbeTools` folder:
+
+- `ProbeTools/LSDV_filtered-candidate_summary_stats_report.tsv` (summary statistics)
+- `ProbeTools/LSDV_filtered-candidate_long_stats_report.tsv` (detailed statistics)
+- `ProbeTools/LSDV_filtered-candidate_low_cov_seqs.fa` (sequences with low probe coverage)
+
+These files enable assessment of probe panel performance and coverage across the LSDV genome, supporting full reproducibility of the myBaits enrichment methodology.
+
 **Genome Sequences**
 
 All five LSDV complete genome sequences analyzed in this study are now available in this repository's `/genomes` folder:
 
 - Three new 2022 Mongolian outbreak assemblies (FASTA and GenBank annotation formats)
-- Two reassembled 2021 Mongolian samples (FASTA format)
+- Two reassembled 2021 Mongolian samples (FASTA and GenBank annotation formats)
 
 **Sequence Alignments**
 

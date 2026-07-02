@@ -1,0 +1,5 @@
+name	target	length	ATGCs	%_ATGCs	bases_0X	bases_1X	bases_2X	bases_3X	bases_4X	bases_5+X	%_cov_1X	%_cov_2X	%_cov_3X	%_cov_4X	%_cov_5X
+LSDV_filtered-candidate	MW355944.1_Lumpy_skin_disease_virus_strain_China_GD01_2020_complete_genome	150606	148101	98.34	454	386	680	986	1484	146616	100.0	100.0	99.8	99.6	98.8
+LSDV_filtered-candidate	MH646674.1_Lumpy_skin_disease_virus_strain_LSDV_Russia_Saratov_2017_complete_genome	150606	147992	98.26	471	383	702	982	1464	146604	100.0	100.0	99.8	99.6	98.9
+LSDV_filtered-candidate	KX683219.1_Lumpy_skin_disease_virus_strain_KSGP_0240_complete_genome	150663	148001	98.23	498	382	745	1103	1546	146389	100.0	99.9	99.7	99.4	98.7
+LSDV_filtered-candidate	AF409138.1_Lumpy_skin_disease_virus_isolate_Neethling_vaccine_LW_1959_complete_genome	150509	147969	98.31	483	421	718	1216	1621	146050	100.0	100.0	99.8	99.4	98.6

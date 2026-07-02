@@ -1,0 +1,2 @@
+name	total_targets	cov_min	cov_5%tile	cov_10%tile	cov_Q1	cov_med	cov_Q3	cov_max	depth_0	depth_1	depth_2	depth_3	depth_4	depth_5+
+LSDV_filtered-candidate	4	99.98	99.99	99.99	99.99	100.0	100.0	100.0	0.32	0.26	0.47	0.71	1.02	97.22
