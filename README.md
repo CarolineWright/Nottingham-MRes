@@ -825,10 +825,7 @@ conda env update -f environments/environment_base.yml
 ---
 
 ## Data Availability
-
-**Raw Sequencing Data**
-
-Raw sequencing reads for the 2022 Mongolian LSDV outbreak samples will be deposited in the NCBI Sequence Read Archive (SRA). 
+ 
 
 **Post-Submission Data Commit**
 
@@ -853,7 +850,7 @@ These files enable assessment of probe panel performance and coverage across the
 
 **Genome Sequences**
 
-All five LSDV complete genome sequences analyzed in this study are now available in this repository's `/genomes` folder:
+All five LSDV complete genome sequences assembled as part of this study are now available in this repository's `/genomes` folder:
 
 - Three new 2022 Mongolian outbreak assemblies (FASTA and GenBank annotation formats)
 - Two reassembled 2021 Mongolian samples (FASTA and GenBank annotation formats)
@@ -872,11 +869,20 @@ These alignments enable independent verification of all analyses presented in Re
 
 **Submission Status**
 
-These sequences are in the process of being formally submitted to NCBI GenBank and will be assigned accession numbers upon acceptance.
+Raw sequencing reads and complete genome sequences from the 2022 Mongolian LSDV outbreak, generated as part of this study, have been deposited in NCBI databases and will be released on 2026-08-31:
 
-**Accession Numbers**
+| LSDV Sample ID | BioProject | BioSample | SRA Accession | GenBank Accession | GenBank Isolate ID |
+|---|---|---|---|---|---|
+| Mongolia_05_2022 | PRJNA1496231 | SAMN61861743 | SRR39891308 | PZ760116 | MOG_22_05 |
+| Mongolia_07_2022 | PRJNA1496231 | SAMN61861744 | SRR39891307 | PZ760117 | MOG_22_07 |
+| Mongolia_11_2022 | PRJNA1496231 | SAMN61861745 | SRR39891306 | PZ760118 | MOG_22_11 |
 
-GenBank accession numbers and SRA project identifiers will be updated in this README upon public release of data.
+Raw sequencing reads from the 2021 Mongolian LSDV outbreak are available in the NCBI SRA, linked to an existing BioProject with corresponding BioSample records (see table below). Complete genome sequences for the 2021 samples, reassembled as part of this study, are pending GenBank deposition; accession numbers will be updated in this README upon GenBank release.
+
+| LSDV Sample ID | BioProject | BioSample | SRA Accession | GenBank Accession | GenBank Isolate ID |
+|---|---|---|---|---|---|
+| Mongolia_M5_S6_2021_Reassembled | PRJNA1065466 | SAMN40101125 | SRR28085241 | Pending | Pending |
+| Mongolia_M2_S5_2021_Reassembled | PRJNA1065466 | SAMN40101126 | SRR28085240 | Pending | Pending |
 
 
 ---
