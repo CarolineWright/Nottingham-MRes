@@ -869,7 +869,7 @@ These alignments enable independent verification of all analyses presented in Re
 
 **Submission Status**
 
-Raw sequencing reads and complete genome sequences from the 2022 Mongolian LSDV outbreak, generated as part of this study, have been deposited in NCBI databases and will be released on 2026-08-31:
+Raw sequencing reads and complete genome sequences from the 2022 Mongolian LSDV outbreak, generated as part of this study, have been deposited in NCBI databases and will be released on 2026-12-08:
 
 | LSDV Sample ID | BioProject | BioSample | SRA Accession | GenBank Accession | GenBank Isolate ID |
 |---|---|---|---|---|---|
